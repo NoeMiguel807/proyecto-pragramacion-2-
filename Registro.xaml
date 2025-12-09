@@ -1,0 +1,19 @@
+<Window x:Class="VentasBlender.Vistas.Registro" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Registro de usuario" Width="480" Height="520" WindowStartupLocation="CenterScreen">
+  <Border Background="White" CornerRadius="10" Padding="20" Margin="20">
+    <StackPanel>
+      <TextBlock Text="Crear cuenta" FontSize="26" FontWeight="Bold" HorizontalAlignment="Center" Foreground="{StaticResource PrimaryBrush}" Margin="0,0,0,20"/>
+      <TextBlock Text="Nombre:"/>
+      <TextBox x:Name="TxtNombre" Height="32" Margin="0,5,0,15"/>
+      <TextBlock Text="Correo electrónico:"/>
+      <TextBox x:Name="TxtEmail" Height="32" Margin="0,5,0,15"/>
+      <TextBlock Text="Contraseña:"/>
+      <PasswordBox x:Name="TxtPassword" Height="32" Margin="0,5,0,15"/>
+      <Button Content="Crear cuenta" Background="{StaticResource PrimaryBrush}" Foreground="White" Height="38" Click="BtnCrearCuenta_Click"/>
+      <Separator Margin="0,20,0,20"/>
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+        <TextBlock Text="¿Ya tienes cuenta?" VerticalAlignment="Center" Margin="0,0,10,0"/>
+        <Button Content="Iniciar sesión" Click="BtnIniciarSesion_Click"/>
+      </StackPanel>
+    </StackPanel>
+  </Border>
+</Window>

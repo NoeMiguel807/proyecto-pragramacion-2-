@@ -1,0 +1,13 @@
+<Window x:Class="VentasBlender.Vistas.CarritoVentana" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Carrito" Height="360" Width="320" WindowStyle="ToolWindow" Topmost="True" ResizeMode="NoResize" ShowInTaskbar="False">
+  <Grid Margin="10">
+    <StackPanel>
+      <TextBlock Text="Carrito" FontWeight="Bold"/>
+      <ListBox x:Name="Lst" Height="200" DisplayMemberPath="Producto.Titulo"/>
+      <TextBlock x:Name="TxtTotal" FontWeight="Bold" Margin="0,8,0,0"/>
+      <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+        <Button Width="90" Click="BtnComprar_Click">Comprar</Button>
+        <Button Width="90" Margin="8,0,0,0" Click="BtnVaciar_Click">Vaciar</Button>
+      </StackPanel>
+    </StackPanel>
+  </Grid>
+</Window>

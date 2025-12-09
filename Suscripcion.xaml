@@ -1,0 +1,10 @@
+<Window x:Class="VentasBlender.Vistas.Suscripcion" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Suscripción" Height="320" Width="420" WindowStartupLocation="CenterScreen">
+  <Grid Margin="12">
+    <StackPanel>
+      <TextBlock Text="Suscribirse" FontSize="18" FontWeight="Bold" />
+      <TextBlock Text="Recibe novedades por correo." Margin="0,8,0,8" />
+      <TextBox x:Name="TxtEmail" Height="28" />
+      <Button Width="120" Margin="0,10,0,0" Click="BtnSuscribir_Click">Suscribirme</Button>
+    </StackPanel>
+  </Grid>
+</Window>
